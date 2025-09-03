@@ -1,0 +1,21 @@
+ img {
+            width: 350px;
+            border-radius: 20px;
+            float left:;
+            margin-right: 10px;
+            margin-left: 10px;
+        }
+
+ em {
+      font-weight: bold;
+      font-style: normal;
+      color: coral;
+    }
+        
+ p{
+        margin-left: 10px;
+       font-weight: bold;
+       font-size: 25px;
+       margin-bottom: px;
+       margin-top: 5px;
+        }
